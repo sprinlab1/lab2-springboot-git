@@ -23,7 +23,7 @@ public class SpringBootConsoleAppApplication implements CommandLineRunner {
     @Override
     public void run(String... args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Введіть ціле невідʼємне число n: ");
+        System.out.print("Введіть число n для обчислення факторіалу (feature-lab2): ");
         int n = scanner.nextInt();
 
         long result = factorialService.factorial(n);
